@@ -1,0 +1,28 @@
+body{
+    background-color: greenyellow;
+    
+}
+button{
+    background-color: red;
+}
+.call-me{
+    background-color: aquamarine;
+}
+.view-cv{
+    background-color: rgb(123, 10, 229);
+}
+.past-work{
+    background-color: brown;
+}
+#intro{
+    background-color: tomato;
+}
+ul .keen-eye{
+    background-color: chocolate;
+}
+.here,.five{
+    background-color: pink;
+}
+li.deliver{
+    background-color: crimson;
+}
